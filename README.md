@@ -12,7 +12,7 @@
 [ACL-paper]: https://aclanthology.org/2026.findings-acl.104/
 
 
-This paper is accepted to **_ACL 2026 Findings_**.<br/>
+Our paper is accepted to **_ACL 2026 Findings_**.<br/>
 **_SungHo Kim_**, Juhyeong Park, Atalay Eda, SangKeun Lee
 
 <br/>
