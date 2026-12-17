@@ -69,6 +69,14 @@ Install the required packages as follows:
 
 ## NLU Tasks
 
+Before running the fine-tuning commands, set the `TASK` variable to the desired task name.
+
+For example:
+
+```bash
+TASK=KorNLI
+```
+
 #### BERT-base (+ **SCRIPT**)
   ```
   CUDA_VISIBLE_DEVICES=0 python KOMBO/nlu_tasks/scripts/run_finetuning.py --model_name bert-base \
