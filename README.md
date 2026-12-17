@@ -32,6 +32,12 @@ SCRIPT is a lightweight, plug-and-play module that injects Korean subcharacter c
 <br/>
 <br/>
 
+## Table of Contents
+
+- [Environments](#environments)
+- [NLU Tasks](#nlu-tasks)
+- [NLG Tasks](#nlg-tasks)
+
 
 ## Environments
 
