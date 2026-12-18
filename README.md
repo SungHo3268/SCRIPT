@@ -107,7 +107,7 @@ Install the required packages as follows:
   
 #### Configuration Options
   - `task_name` <br/>
-  : KorNLI, KorSTS, NSMC, PAWS_X, KB_BoolQ, KB_Wic, KB_COPA, KB_HellaSwag, KB_SentiNeg
+  : KorNLI, KorSTS, NSMC, PAWS_X, KB_BoolQ, KB_WiC, KB_COPA, KB_HellaSwag, KB_SentiNeg
   - `tok_type` *(Available for BERT)* <br>
   : stroke, cji, bts, jamo_var, jamo_distinct (only for KOMBO), char, morpheme, subword, morphemeSubword, word
   - `set_script` *(Enable the SCRIPT module during fine-tuning)* <br/>
